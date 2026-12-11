@@ -27,3 +27,5 @@ Con esta práctica aprendí a trabajar con selecciones, capas y modificacionesde
 
 # Resultados:
 
+<img width="1280" height="914" alt="skibidi (1) (3)" src="https://github.com/user-attachments/assets/3e7caf14-e330-40b6-bb58-8dd4e39342b7" />
+
