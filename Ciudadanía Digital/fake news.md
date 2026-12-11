@@ -17,6 +17,7 @@ Para detectar una Fake News podemos seguir varios pasos:
 ---
 
 # Ejemplo: un tiburón en una calle inundada
+<img width="480" height="270" alt="image" src="https://github.com/user-attachments/assets/58bc2fbb-e36a-484f-b4db-c3874af333e7" />
 
 
 Uno de los ejemplos analizados fue una imagen en la que aparece un supuesto tiburón nadando por una calle inundada de Houston.
@@ -49,6 +50,8 @@ Para validar una noticia relacionada con la salud es necesario consultar estudio
 ---
 
 ## Un pingüino fotografiado en una playa tropical
+
+<img width="1413" height="944" alt="image" src="https://github.com/user-attachments/assets/42d9c2d6-cb9f-4aad-a4fc-96e56ecab0ff" />
 
 También analizamos el caso de un pingüino que supuestamente aparecía en una playa tropical.
 
