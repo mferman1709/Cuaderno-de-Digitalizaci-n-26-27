@@ -4,6 +4,8 @@ En este trabajo utilicé la herramienta **GIMP** para editar una imagen de una c
 
 El objetivo de la actividad era aprender a utilizar herramientas de edición digital como el **clonado** y la **perspectiva**, consiguiendo integrar objetos dentro de la imagen de una forma que pareciera real.
 
+<img width="1280" height="1280" alt="image" src="https://github.com/user-attachments/assets/861e7fc0-e46b-450b-911e-1da0b10d7630" />
+
 ## Herramienta de clonado
 
 La herramienta de clonado permite copiar una parte de una imagen y reproducirla en otra zona. Se utiliza principalmente para eliminar elementos no deseados, duplicar objetos o añadir detalles manteniendo la misma textura y colores de la imagen original.
