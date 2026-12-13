@@ -1,5 +1,7 @@
 # Cuaderno de Digitalización
 
+<img width="1080" height="675" alt="image" src="https://github.com/user-attachments/assets/df7122ed-276b-4dcf-b726-3a7d8bd742a7" />
+
 ## Descripción
 
 Este repositorio contiene mi **Cuaderno de Digitalización**, realizado durante el curso. En él se recogen las diferentes actividades y proyectos desarrollados en clase, utilizando herramientas de edición de imágenes, diseño vectorial, seguridad informática y otras tecnologías digitales.
@@ -61,3 +63,6 @@ Los principales objetivos de este cuaderno han sido:
 ## Nota
 
 Parte de los textos y explicaciones incluidos en este cuaderno han sido redactados con la ayuda de **inteligencia artificial (ChatGPT)** como herramienta de apoyo. Todo el contenido ha sido revisado, adaptado y organizado por mí para reflejar el trabajo realizado durante las actividades del curso.
+
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/bcefcd7b-de03-4593-9158-233578e2f8d8" />
+
