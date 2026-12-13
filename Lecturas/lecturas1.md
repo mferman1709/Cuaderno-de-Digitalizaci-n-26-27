@@ -1,5 +1,7 @@
 # Criptomonedas: ¿Dinero sin bancos?
 
+<img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/758e776a-5637-4276-b19a-3c8bb41d8a17" />
+
 ## Resumen de la lectura
 
 La lectura explica cómo funcionan las criptomonedas, especialmente Bitcoin, y la importancia de la tecnología **blockchain**. Esta tecnología funciona como un registro digital compartido entre miles de ordenadores, donde quedan guardadas todas las transacciones realizadas. Gracias a esto, modificar información antigua resulta prácticamente imposible.
